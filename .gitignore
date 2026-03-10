@@ -65,3 +65,7 @@ yarn-error.log*
 
 # RSpec
 /backend/.rspec_status
+
+# Local and lock files
+/backend/Gemfile.local
+/frontend/package-lock.json
